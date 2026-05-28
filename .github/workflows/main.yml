@@ -1,0 +1,11 @@
+name: Hello GitHub Actions
+# 触发条件：每次push代码到main分支时运行
+on:
+  push:
+    branches: [ main ]
+jobs:
+  hello-job:
+    runs-on: ubuntu-latest # 运行环境（Ubuntu系统）
+    steps:
+      - name: 输出Hello
+        run: echo "Hello, GitHub Actions! 🚀"
